@@ -1,658 +1,286 @@
+
+Gemini
+
+
+Neuer Chat
+Mediathek
+Bilder
+Geplant
+Anpassen
+
+Mehr
+Neues Notebook
+
+Webinar-Radar JSON-Generierung
+
+Prompt-Optimierung Freiburg-Kinderkalender
+
+Arbeitszeit- und Pausenberechnung
+
+Erstellung eines Morgen-Briefing-Skills
+
+Webinar-Skill aktualisieren
+
+Generali PKV-Tarifcheck für Beamte in BW
+
+Suche mir kostenfreie Webinare aus dem Internet. Egal ob sie sofort aufrufbar sind oder zu einem bes
+
+Hausrenovierung: Aufgaben und Zeitplan
+
+Wanderrouten-Vorschläge für Freiburg
+
+Angebote Vergleichen: Fehlende Informationen
+
+Außenfugen: Dichtstoffe für Haus & Fenster
+
+Familienurlaub ab Freiburg planen
+
+Freiburg: Ausflüge mit Kind
+
+Grüffelo-Stil: Hase und Möp Ideen
+
+Die Geschichte vom kleinen Jaweißich
+
+Aktivitäten
+
+Freiburg im Breisgau, Deutschland
+Basierend auf deinen Orten (Zuhause)
+
+
+Christopher Nussbaumer
+
+Upgraden
+
+Unterhaltung mit Gemini
+kannst du mit für folgende Seite: https://webinar-radar.netlify.app/ ein neues .json file ausgeben mit angeboten?
+
+
+
+
+Code einblenden
+Your JSON file is ready
+
+
+webinar-radar-angebote
+JSON
+
+Geöffnet
+Ich habe die Struktur von Webinar-Radar (Kategorien, Live/On-Demand-Filter, Ohne Anmeldung-Flag und deine priorisierten Plattformen) direkt übernommen und 11 kostenlose Angebote in webinar-radar-angebote.json abgelegt.
+
+Wichtige Hinweise zur Nutzung:
+
+On-Demand & dauerhafte Kursseiten (7 Einträge): Blackmagic Design (DaVinci Resolve Trainings), Adobe (Premiere Pro Tutorials), OPEN vhb, DIE / wb-web (EULE / KIBASE), Deutscher Bildungsserver (KIMADU / OER), iMooX und OMT Mediathek sind mit "registrationRequired" passend hinterlegt und direkt verlinkt.
+
+Live-Termine für Januar 2027 (4 Einträge): Da für diese Anfrage keine Live-Websuche ausgeführt wurde, sind die konkreten date- und time-Felder bei OMR Education, OMT, W.A.F. Seminar und Friedrich-Ebert-Stiftung als Platzhalter im Format YYYY-MM-DD angelegt — bitte vor dem Einspielen in dein GitHub-Repo kurz gegen die verlinkten Übersichtsseiten abgleichen (oder Bescheid geben, falls ich per Websuche alle realen Januar-2027-Einzeltermine direkt heraussuchen soll).
+
+Falls dein Frontend auf webinar-radar.netlify.app bestimmte exakte Feldnamen erwartet (z. B. titel, anbieter, kategorie, datum, link auf Deutsch statt Englisch), schick mir kurz die alte .json-Struktur oder einen Ausschnitt davon, dann passe ich das Schema 1:1 an.
+
+
+
+
+
+Bitte vorher eine Live suche machen und folgende Feldnamen eintragen, hier ein Beispiel: 
+
+"period": "live",
+
+      "isoDate": "2026-12-09",
+
+      "date": "Mi, 09.12.2026 · 16:00–16:45 Uhr",
+
+      "title": "Von KI-Assistenten zu KI-Agenten: Legal Operating Model 2027",
+
+      "provider": "Flank",
+
+      "topics": ["ki", "nocode"],
+
+      "topicLabel": "KI-Agenten & Automatisierung",
+
+      "desc": "Wie Teams von einfachen KI-Assistenten zu autonomen Agenten-Workflows übergehen (inkl. Aufzeichnung).",
+
+      "regRequired": true,
+
+      "regText": "Kostenlos · Anmeldung erforderlich",
+
+      "url":
+
+
+
+
+
+Code einblenden
+Die aktualisierte JSON-Datei mit Live-Suchergebnissen und deinem exakten Schema liegt bereit: 
+
+webinar-radar-angebote
+JSON
+
+Geöffnet
+ (webinar-radar-angebote.json).
+Alle Einträge nutzen jetzt exakt deine Feldnamen (period, isoDate, date, title, provider, topics, topicLabel, desc, regRequired, regText, url) und basieren auf den aktuellen Suchtreffern:
+
+OMR Education – KI im Marketing 2027 (2027-01-26, next)
+
+OMT – SISTRIX SEO Talk (Runde 21) (2027-01-28, next)
+
+Friedrich-Ebert-Stiftung – Künstliche Intelligenz in der politischen Kommunikation (2027-01-26, next) sowie KommunalAkademie digital: Öffentlichkeitsarbeit (ondemand)
+
+Blackmagic Design – DaVinci Resolve for New Users (2027-01-29, next), plus Ausblick auf Creative Looks with AI Tools (2027-02-19) und Fairlight Fundamentals (2027-02-26) – bei den GMT-Zeiten (14:00 GMT → 15:00 MEZ) ggf. Zeitzonen-Mapping im Frontend prüfen
+
+iMooX – Digitale Barrierefreiheit (MOOC) (ondemand)
+
+Für die Veranstaltung der Friedrich-Ebert-Stiftung am 26.01.2027 war in den Suchergebnissen keine Uhrzeit hinterlegt; dort habe ich vorläufig 11:00–12:00 Uhr eingetragen und empfehle einen kurzen Gegen-Check auf der Detailseite.
+
+
+
+
+
+
+
+
+
+
+Automatic
+
+Gemini ist eine KI und kann Fehler machen, auch bei Informationen über Personen. Datenschutz und Gemini
+
 {
   "meta": {
-    "updatedAt": "2026-12-09T16:00:00+01:00",
-    "source": "Webinar-Radar Kuratierung"
+    "title": "Webinar-Radar",
+    "generatedAt": "2026-12-23T11:22:00+01:00",
+    "focusMonth": "2027-01",
+    "count": 8
   },
   "items": [
     {
-      "period": "live",
-      "isoDate": "2026-12-09",
-      "date": "Mi, 09.12.2026 · 16:00–16:45 Uhr",
-      "title": "Von KI-Assistenten zu KI-Agenten: Legal Operating Model 2027",
-      "provider": "Flank",
-      "topics": ["ki", "nocode"],
-      "topicLabel": "KI-Agenten & Automatisierung",
-      "desc": "Wie Teams von einfachen KI-Assistenten zu autonomen Agenten-Workflows übergehen (inkl. Aufzeichnung).",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5JQqvlxd38riPW8_S2SF-Kj-I1GA-whExSG_Jc2-qV6wRmm5CEKgGtRHmnl7_fdwY7eWQPjB7DtBktEoYMvsWrC8MZL1hyCmaBEcN0Q3oXn8Q6UGQszddLJgr8qTE_8sSDfUBOAkzdU2DnhPfjI7_2l8="
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-09",
-      "date": "Mi, 09.12.2026 · 16:00–17:00 Uhr",
-      "title": "Führungskräfteentwicklung: Erfahre mehr über den Commitment Kompass",
-      "provider": "icommit",
-      "topics": ["fuehrung"],
-      "topicLabel": "Teamführung & Leadership",
-      "desc": "Impulse für Leadership, Mitarbeiterbindung und moderne Teamführung.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgePlT5Uzl8ZawueR1bMsNKQyMD49pCMb9_UIIwdqNtxwvpEj4nLb41j9kzUiKoAOQ_PqCzSp1FGmWEPwbaEhuLe5opPgwh3iT9TsJUbf1rml1KrGLbHFb6f6bKHFhRIKkqqCV_fuVGQ0FbqLyqaaT5siGyKCZw9cAhIUHtxOJVtmeBmYBlkoM"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-10",
-      "date": "Do, 10.12.2026 · 11:00–12:30 Uhr",
-      "title": "Nachhaltig ohne festes Haus? Wie solo-selbstständige Künstler*innen zum Klimaschutz beitragen können",
-      "provider": "Kulturrat NRW",
-      "topics": ["medien"],
-      "topicLabel": "Medien & Kreativpraxis",
-      "desc": "Pilot-Webinar zur nachhaltigen Praxis in Kultur-, Medien- und Kreativberufen.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://kulturrat-nrw.de/veranstaltungen/nachhaltig-ohne-festes-haus/"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-10",
-      "date": "Do, 10.12.2026 · 14:00 Uhr",
-      "title": "Im Job weiterkommen, wenn es menschelt und schwierig ist",
-      "provider": "UP'N'CHANGE (Gabriele Lang)",
-      "topics": ["fuehrung"],
-      "topicLabel": "Teamführung & Konfliktlösung",
-      "desc": "Vier praktische Schlüssel zur Konfliktlösung und souveränen Kommunikation im Team.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://www.upnchange.com/digitools/kostenloses-webinar-konflikte-als-wachstumsmotor/"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-11",
-      "date": "Fr, 11.12.2026 · 08:30 Uhr",
-      "title": "Frühstücks-Webinar Teil 3: KI im Betrieb",
-      "provider": "W.A.F. Seminar",
-      "topics": ["ki", "fuehrung"],
-      "topicLabel": "KI im Unternehmen & Führung",
-      "desc": "Kompakter Morgen-Impuls zu KI-Einsatz, Mitbestimmung und betrieblicher Praxis.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv3HoY0rad_fSR6i72OyELKSKGzjOERK5PviW91Y3tDGJjPTbrxPwa8Eam866ihDfyOBfrBDvxqY1SDhUcp87jmncFHwWT8tNbGYSlnDH4qYvVFVbNBuTSImcWlyUJ2jkXCZ3LVCkJjzuTwKaCkoDUdTL7FyPtlcF7ny4c"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-11",
-      "date": "Fr, 11.12.2026 · 16:00–17:00 Uhr",
-      "title": "Barriere-beFREItag – Termin 11",
-      "provider": "Ideenquelle (via A11y HUB)",
-      "topics": ["a11y"],
-      "topicLabel": "Digitale Barrierefreiheit (WCAG/UX)",
-      "desc": "Offener Austausch und Praxisimpulse rund um barrierefreie digitale Angebote.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhoBAJ_AnQCW10QGIaLQa419MAmiK9lWzKyA_CWalsLp2uBICbF9wzjJbaZ75UE1YKr3btVgj4Znhku8yVJRHYzgZsFvYwefCt-PZoqDHzhI1hpkF43prsx5wvYpA14kRpcYeY6-6hQ87qwKM="
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-14",
-      "date": "Mo, 14.12.2026 · 14:00–15:00 Uhr",
-      "title": "Differenzierte Lernwege und flexible Curricula – beispielhafte Projekte (2LIKE, FlexKom, AIS)",
-      "provider": "e-teaching.org (Leibniz-Institut für Wissensmedien)",
-      "topics": ["lernen", "ki"],
-      "topicLabel": "Lern-Apps & adaptive KI-Systeme",
-      "desc": "Vorstellung praxiserprobter adaptiver Lernsysteme und flexibler Lernumgebungen (inkl. Aufzeichnung).",
-      "regRequired": false,
-      "regText": "Kostenlos · Ohne Anmeldung",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCd5cwAQXukeZmsktXZpj8kc5aybFTD_HrsVD0TxoGfJgo0jcs1eRaCfstxQn-RgHGpWxa-CkI0BBra5iopCQXPFQRQT05qVS2ZT4hUuSTTViG6aQfrSs_TsuEpK2mMgI4eGWTweQ4fGbxyd0rPlHSqsZfjTv9RPzYkHiQZXhcssp0fLEqMcv6hKP9-BaJ3djvPIQdfNDrR46vzOVzKawbDkBsu74v2VXPgBeAiXFOHVvXAgf_13FMGZZBly3L1oyKaAooUkrIMG_iID3f8z_QkJissuuBNN3PM0e2"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-15",
-      "date": "Di, 15.12.2026 · 10:00–11:30 Uhr",
-      "title": "Ethische Aspekte von Agentic AI",
-      "provider": "AI Factory Austria (AI:AT)",
-      "topics": ["ki"],
-      "topicLabel": "KI-Agenten & Governance",
-      "desc": "Deutschsprachiger Workshop zu Verantwortung und Ethik autonomer KI-Agenten (auch für 16.12., 13–17 Uhr gelistet).",
-      "regRequired": true,
-      "regText": "Kostenlos (EU/EuroHPC) · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3KqI0Fy7MUvZjrpfd6Wb_QlPgUcbiePFTAzX2NsnZnHZeCeKm9dhAGfjJeDABGu_rR2Sh2hZiJ1VsMOf3HFMcSJx0Ta-ASSDI2xJFUTQhVc6Xy3bh7a7pauVacjeowQDdk6Hhx56X6xM5xkq4GQgzppvV"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-15",
-      "date": "Di, 15.12.2026 · 13:00–17:00 Uhr",
-      "title": "Explainable AI 3: Evaluating Explainable AI",
-      "provider": "AI Factory Austria (AI:AT)",
-      "topics": ["ki"],
-      "topicLabel": "Künstliche Intelligenz",
-      "desc": "Vertiefung zur Bewertung erklärbarer KI-Modelle und Interpretationsmethoden.",
-      "regRequired": true,
-      "regText": "Kostenlos (EU/EuroHPC) · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlMvERwhWIQVMfgksEdJOH5VziHPimRKjcNWuFj_6ePC62oX1mGXqHdMYqhruf0YsdI7BUem44_Z0HiUOL6qifWiFQXZcjaVVVmrUT8HrnmYBfFkYwBucAUUXMlRv9JAXxhH4LVM8yEt-6gqrGHiyBp04WFA0j4XQf837ubfY="
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-15",
-      "date": "Di, 15.12.2026 · 15:00–16:00 Uhr",
-      "title": "Von der GEO-Analyse zur GEO-Strategie – Der Praxis-Workflow mit MCP",
-      "provider": "OMT",
-      "topics": ["ki", "medien", "nocode"],
-      "topicLabel": "KI-Workflows (MCP) & Medien",
-      "desc": "Generative Engine Optimization und automatisierte Daten-Workflows per Model Context Protocol.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJZvOc5XzncywDvYbJgA_lhiDqy4REVzrnMdNad8GT_q6o5C-SpuxCIezoeEjLSDFn0PYXmTt9SlouHE6TGKOd-imkapgaBDF7tcZszTOsFg0CpYdU3zzC-GW8kXwNRYYJ6gImXB85nBZkAEcroTC7TYxkcpdKH3XDamzLMgbqmDZRq8VwC8p98Wq-04I5S6PNYOtd"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-16",
-      "date": "Mi, 16.12.2026 · 11:00–11:45 Uhr",
-      "title": "Enterprise Accessibility – Daten, KI und Digitale Kollegen als Schlüssel zur digitalen Teilhabe",
-      "provider": "axes4, Precisely & Dialog Group",
-      "topics": ["a11y", "ki"],
-      "topicLabel": "Barrierefreiheit & KI",
-      "desc": "Wie KI und strukturierte Datenprozesse Unternehmenskommunikation barrierefrei skalieren.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS22bKHPIygv_UYjQHJ-JfE6y6tMr7oi1oAJ_jwLTP0CnZFpXyExeTrf8X6ZzNE8-mxq87qh3ReGfafgL8Jezko2Rf1ZkKulibWUwm4Xq4FnXcwPAdeqy8H-BUwlnXnMCSQPFyG1oSnEFHtbOUSFgi5_MzeM5Kl685mllTXXEDJTuLR6dLHk2pVbI2ou0_EJVTn0X8NWu8E-g1IGzMAYBlAIZqB9ewWygObuA9v1hgVAl3AY7qwq89DQDP5Gra9DxIiQ1u-LMNMQ=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-16",
-      "date": "Mi, 16.12.2026 · 13:00–17:00 Uhr",
-      "title": "Explainable AI 2: Vom Datenverständnis zur Modellinterpretation",
-      "provider": "AI Factory Austria (AI:AT)",
-      "topics": ["ki"],
-      "topicLabel": "Künstliche Intelligenz",
-      "desc": "Deutschsprachiger Workshop zu nachvollziehbaren KI-Entscheidungen.",
-      "regRequired": true,
-      "regText": "Kostenlos (EU/EuroHPC) · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcLeYl-oTt-AekR4Khxt-IJDca5IABLwK6y4hTLtqFKYi0sysIde-Z9tLCvAv8C_BfoCMVevZQQxNbEhROopCnl3F9R9jLhYDE-WGzkVblH8I6E1M5b4G5fllkxkyhL_ytdotmejCUxvtPRFuO8tsCLdPFpSMpSHWgL1OEwPcybKWDDqeG3DA1MoAwgp-tZi6d3UY="
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-16",
-      "date": "Mi, 16.12.2026 · 16:00–17:00 Uhr",
-      "title": "From question to answer: Communicating effectively with AI chatbots for beginners",
-      "provider": "AI Factory Austria (AI:AT)",
-      "topics": ["ki"],
-      "topicLabel": "KI & Prompting (Englisch)",
-      "desc": "Einsteiger-Session für strukturiertes Prompting und bessere Chatbot-Ergebnisse.",
-      "regRequired": true,
-      "regText": "Kostenlos (EU/EuroHPC) · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI2fWj8nZdR1h8CaEZwVymcPFjcoUy-0LEBnwZRWWPxeekUjXqGx1mQ8KUztI7jN7O_mmap0cAhhK6I3Xkaepz5GOcCzLOOFvqrzEjyBvMUHtSVEXMjFLgfqRmByqwtqPGWbX3pZUUvZ-3uAyvaqLYIe_q3FzPgxGk1pzzUaGtdG9hUcLwLRbRMRXxS6ru_iWEWYToMKAkNowzR1oLTXH5vz1l"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-17",
-      "date": "Do, 17.12.2026 · 15:00–16:00 Uhr",
-      "title": "SISTRIX SEO Talk (Runde 20)",
-      "provider": "OMT",
-      "topics": ["medien"],
-      "topicLabel": "Medien & Content-Sichtbarkeit",
-      "desc": "Aktuelle Suchmaschinen-Entwicklungen, Content-Qualität und organische Reichweite.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQWaGngGfVvv_l-RYjlb4FD-_75qX-XNwRXhrrSHr9AD7h-GL_JcBDu7mMZdy3gop40RbUFDjk1QcUbi9n14ZiJXWdrCNlKug3Izt0APtxZzl6dtBm17FSSd_fCsoSWCyzomxAmeyz9a_HsjQ="
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-18",
-      "date": "Fr, 18.12.2026 · 08:30 Uhr",
-      "title": "Frühstücks-Webinar Teil 4: Gut vorbereitet ins neue Jahr 2027",
-      "provider": "W.A.F. Seminar",
-      "topics": ["fuehrung"],
-      "topicLabel": "Teamführung & Jahresplanung",
-      "desc": "Kompakter Jahresabschluss zu Organisation, Zusammenarbeit und Ausblick 2027.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHbOjApesqiTP_ghQ2C0G48Rz29chNG3JRGxZz41A_YtpEyBDFswnf-6Mym4sODy3TULubj9ZPT_1HxomVREA1MiLF1Oc8b8mqPIit5d4agCq0vN4W3oeaPbev7I1HKebY8T-PmMapm_9FjSMzkDfDNCPvZV3QCswOVAjq"
-    },
-    {
-      "period": "live",
-      "isoDate": "2026-12-18",
-      "date": "Fr, 18.12.2026 · 09:30–11:30 Uhr",
-      "title": "Online-Marketing Trends 2027: Der große OMT-Talk",
-      "provider": "OMT",
-      "topics": ["ki", "medien"],
-      "topicLabel": "KI-Agenten, Medien & Strategie",
-      "desc": "Zweistündiger Jahresausblick u. a. zu AI Search, autonomen KI-Agenten und Content-Strategien.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5OHRBZeAKU86peTA8lyhXScqyc-p60xNSH7OPwP1GlGMdlxPiFPYanutVj5vGf6eRboO7vN-EbpXAcBWjgHQdKJ9x_yfjNrtBWxUvE9VxpxiSBDMnIrsangtAxbCwAYUKLcI-IMCGp1-vnu7AIPw="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-06",
-      "date": "Mi, 06.01.2027 · 08:00 Uhr MEZ (15:00 SGT)",
-      "title": "Introduction to SMPTE-2110",
-      "provider": "Blackmagic Design",
-      "topics": ["video"],
-      "topicLabel": "Videoproduktion & Broadcast",
-      "desc": "Englischsprachige Grundlagen zu IP-Video, Audio-Routing und Netzwerk-Standards vs. SDI/NDI.",
-      "regRequired": true,
-      "regText": "Kostenlos · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU5w8EsYbhzmFp1G6MN-sURREx8-LczYbkcMHEfCuMBHzcHwkdaCa_DStTBahbvCO4hwmr4SaU7yvKAjmX5wRlzawV9OSiLKVlBJKDPvmPHnni0d6T8TcPY-hIe4lO5m91prretKxCVYTuZKaTDr0H4w=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-07",
-      "date": "Do, 07.01.2027 · 17:00–17:45 Uhr",
-      "title": "Wie man die Fluktuation neuer Mitarbeitender in der Produktion senkt",
-      "provider": "OPEX",
-      "topics": ["fuehrung"],
-      "topicLabel": "Teamführung & Onboarding",
-      "desc": "Praxisbeispiele für erfolgreiches Onboarding, Führungskultur und Mitarbeiterbindung.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0QcS-2IWXm8lr9axYtNs8j6mZ8rlC_mWGyIyh2NUJ2t2cwVu1IbXpKo1a2QLYEKnDWtkk6HCsaP_U1HeW5pJCWvjXWDYYAHD-8cA94AabKAieHf0AVGdlWRtXJGSEwa-dF7jHtz3CBstEVKmQjg=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-08",
-      "date": "Fr, 08.01.2027 · 18:30–ca. 20:00 Uhr",
-      "title": "Einführung in Positionierung, Contentstrategie und LinkedIn (inkl. Storytelling mit Niveau)",
-      "provider": "Ultraviolett (Lisa Schlichting)",
-      "topics": ["medien"],
-      "topicLabel": "Storytelling & Content-Strategie",
-      "desc": "Wie klare Positionierung und glaubwürdiges Storytelling auf Social Media zusammenspielen.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkei29yugckBBcPvBRuvvzQNrDtdWiE2buaWinqYtjYiMLZZKQaAqZJpHLfuc_edWIm83kESe8yuFh0YbIzHEzYHVN260_RMWJg7HTUCp3M5veAPgvssE1e1J3c0ZBTBmnGnTD7g=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-13",
-      "date": "Mi, 13.01.2027 · 11:00 Uhr",
-      "title": "Microlearning – Hype oder Gamechanger für die Personalentwicklung? (Content Kit)",
-      "provider": "Haufe Akademie",
-      "topics": ["lernen", "fuehrung"],
-      "topicLabel": "Lern-Apps, Microlearning & PE",
-      "desc": "Themen-Webinar rund um kompakte digitale Lerneinheiten in der modernen Personalentwicklung.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4tSJzXB8T1jIAeCy9G56KvPE_qn8PCSJ1HXNNOIN5896uF2-U3tGGDzBJX_hES5QTLSwb4nUkO44_aDLVRy2uJSEgBqzk30Tw_pRKICPRI4hwxohvWW3vnCtSRIX45IOSyPlhJSBWkw=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-14",
-      "date": "Do, 14.01.2027 · 10:00–10:30 Uhr",
-      "title": "Anreichern, Umschreiben, Prüfen – integrieren Sie KI in WoodWing Studio",
-      "provider": "a&f systems",
-      "topics": ["ki", "medien", "nocode"],
-      "topicLabel": "Medien, Publishing & KI (MCP)",
-      "desc": "Redaktionelle KI-Workflows, Cloud-Integration und MCP im Verlags- und Medienalltag (inkl. Aufzeichnung).",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdz7g6TIDUE6w_H0ACa8HqpecyQlgmI4cGRaqKqurB26qCZuc_8TSRmKpPbznDcQRJLb9NoDofTPzVv0g2YJzC6sxL7OuMbWK26-zENo42H8hkJ7blw4ddRBWuoePJHkcqNPUaPRdnDGmLepGm-MHEq8euaXd4JIZBt-NZ_8Q="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-14",
-      "date": "Do, 14.01.2027 · 13:00–16:30 Uhr",
-      "title": "Process Automation with n8n: Lead & Inquiry",
-      "provider": "AI Factory Austria (AI:AT)",
-      "topics": ["nocode", "ki"],
-      "topicLabel": "No-Code Automation (n8n) & KI",
-      "desc": "Hands-on-Workshop auf Englisch zu automatisierten Workflows mit n8n (auch für 19.01. gelistet; Anmeldeschluss 13.01.).",
-      "regRequired": true,
-      "regText": "Kostenlos (EU/EuroHPC) · Inst./geschäftl. Mail",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7gWBFpADy-DlJYRpqy_Cu2UBfGWn3XxdlFatK34QZJST4eTeZBpJHlPFlMYlmAiGSEspq0WMTfxgMu3uTmKfndguiu5qf4G3vrkeeFjSMQYtZ7LGnTtmo2DY-kj65USyjZiD4MWb0i_hbEuaCsUQVjUvvIbeRtbl8vBud"
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-15",
-      "date": "Fr, 15.01.2027 · 10:00–11:00 Uhr",
-      "title": "KI im Rechnungswesen: Vom Buchhaltungsexport zum Finanz-Dashboard",
-      "provider": "Haufe Akademie",
-      "topics": ["ki", "nocode"],
-      "topicLabel": "KI & Prozessautomatisierung",
-      "desc": "Praxis-Webinar mit Live-Demo zur automatisierten Auswertung und Visualisierung von Finanzdaten.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWnmJDi17lEM3d4FONSAyTLbBq5aIH34ZG_-l6d9pu5CpSbYfDkmrm7PpW_oGPny9Hcq567wzSUXAD3nUBzMdhYspgluV_orF3Fs2f6OMAcyIMTzQk3P36K1hIWGjF6SoRINBvNQ=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-18",
-      "date": "Mo, 18.01.2027 · 14:00–15:00 Uhr",
-      "title": "Adaptive Medien im Studium: Lernunterstützung oder Kompetenzverlust?",
-      "provider": "e-teaching.org (Leibniz-Institut für Wissensmedien)",
-      "topics": ["lernen", "ki"],
-      "topicLabel": "Lern-Apps & adaptive Medien",
-      "desc": "Offene Online-Podiumsdiskussion zu Chancen und Risiken KI-gestützter Lerntools (inkl. Aufzeichnung).",
-      "regRequired": false,
-      "regText": "Kostenlos · Ohne Anmeldung",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERM-tXjIIQarp2Di2ebsz1h9mI4RJQJ9rMMkW3z4B8qY1A4iiuU_sRi7qimztsmTT7DGpj4WZlIPCNPY6DaB2skDlz8KvcXLaxlqxrmnd0YdMuHLaBMGKQ2a-ubI1N7Pz_GZWKnPqiu5blk4_jNolPgWcjHwDoYkzdbNz_yRJKZhzWByZvprN6IsoSbZXCUgAWzCbim6SVVbY8qSFZgXb2xe1J7ol1xPF_CWoYxJ3ankR5RhspcxUh21aXcq-5J7HZ08rDssNByCY="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-19",
-      "date": "Di, 19.01.2027 · 13:00–15:00 Uhr",
-      "title": "Wawi-Programm Info-Webinar: Geförderte Organisationsentwicklung",
-      "provider": "swapwork",
-      "topics": ["fuehrung"],
-      "topicLabel": "Teamführung & Change",
-      "desc": "Informationen zu strukturierten Veränderungsprozessen, Teamkultur und Führung.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERjvEryJMtgYGnOEejhczzeBsX0ZwQZLSGOm60zg-wgSRlXuhMI6uTKRA_OlmvMaCiv-MH2gFy1Lcej5gqyjG-1zSLn90mg58kM_Ef67oqKEdBb24xDIaiToYsgQ=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-21",
-      "date": "Do, 21.01.2027 · 13:00 Uhr",
-      "title": "Zwischen Motivation und Administration: Pflichtschulungen effizient und wirksam umsetzen",
-      "provider": "Haufe Akademie",
-      "topics": ["lernen", "fuehrung"],
-      "topicLabel": "Lerntools & Compliance College",
-      "desc": "Wie digitale Lernformate so gestaltet werden, dass Teams motiviert dabeibleiben.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4tSJzXB8T1jIAeCy9G56KvPE_qn8PCSJ1HXNNOIN5896uF2-U3tGGDzBJX_hES5QTLSwb4nUkO44_aDLVRy2uJSEgBqzk30Tw_pRKICPRI4hwxohvWW3vnCtSRIX45IOSyPlhJSBWkw=="
-    },
-    {
-      "period": "live",
+      "period": "next",
       "isoDate": "2027-01-26",
       "date": "Di, 26.01.2027 · 11:00–12:00 Uhr",
-      "title": "5 Skills, die du als Creative Strategist entwickeln musst (KI im Marketing 2027)",
+      "title": "Kostenloses Online-Seminar: KI im Marketing 2027 (inkl. Aufzeichnung)",
       "provider": "OMR Education",
-      "topics": ["ki", "medien"],
-      "topicLabel": "KI, Kreativproduktion & MCP",
-      "desc": "Einsatz von ChatGPT, Claude, Gemini und MCP in kreativen Kampagnen- und Content-Prozessen.",
+      "topics": [
+        "ki",
+        "agenten"
+      ],
+      "topicLabel": "KI & Agenten",
+      "desc": "Patrick Klingberg zeigt 5 Hebel für KI im Marketing 2027 (Modellwahl, Wissensbasis, 70/30-Regel) als Auftakt zum 6-wöchigen KI-Intensivkurs.",
       "regRequired": true,
       "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLht1HeKwVP_-G2otBMaMz_7Y2HRJXj11ovP36FvewjXqcJ0-RcEdDioYySN7Ww1eJ8gqz1CQbzCYBfBarG29UH1qzi-6KykUx3ovuugn3T_NG1Ll0mcosP1ixXBBvACdpLi3dEpZQhX89vFWzzGFe"
+      "url": "https://education.omr.com/pages/webinar-registrierung"
     },
     {
-      "period": "live",
-      "isoDate": "2027-01-26",
-      "date": "Di, 26.01.2027 · ab 13:00 Uhr",
-      "title": "Digital Learning Day #5 – Trends 2027 für die Personalentwicklung",
-      "provider": "Haufe Akademie",
-      "topics": ["lernen", "fuehrung", "ki"],
-      "topicLabel": "Digital Learning & PE",
-      "desc": "Kompaktkonferenz zu aktuellen Lerntools, Kompetenzentwicklung und KI-gestütztem Lernen.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXaffhu3uQiWtWUsOa-zZI9leixUR0lh1zHwspoGe_0FgbY7UELUPu3ImGeOZkyX4HSFCRL2lmNapG8z2Xfwlao2Vyo-yMuSMSSYFs0zQGN_ajwjtBGaN7pfX5M-DeZhis8ljy-bzs-fyK3XYPeZA2OQLBmryxZ15BPb60J3c7YVQ="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-26",
-      "date": "Di, 26.01.2027 · 19:00–20:00 Uhr",
-      "title": "Crashkurs: So mache ich Pressefotos, die wirken (Veranst.-Nr. 292697)",
-      "provider": "Friedrich-Ebert-Stiftung",
-      "topics": ["medien", "video"],
-      "topicLabel": "Medien, Fotografie & Storytelling",
-      "desc": "Bildaufbau, Motivwahl und visuelle Wirkung für Presse- und Öffentlichkeitsarbeit.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung (2–3 Sätze Motivation)",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu2-_SmSYUU9VWokjUW-zMQqjigaErGad2asres_rSiCo6DvJf4VnnG1u-VabWiwi9arluN63kajXxssJFINxyIYYMxUm8aM4wSSBztRXnF3DfZY2kssI0BuVkphb77E0lQv-9IbMq1oc_ChatcV-RZlXbNA=="
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-27",
-      "date": "Mi, 27.01.2027 · 11:00–ca. 12:00 Uhr",
-      "title": "Digital Trends 2027: Agentic Commerce (mit Adobe, IFH Köln, Mollie, pixx.io & SKW Schwarz)",
-      "provider": "TechDivision & Partner (u. a. Adobe)",
-      "topics": ["ki", "video", "medien"],
-      "topicLabel": "KI-Agenten & Adobe-Ökosystem",
-      "desc": "Wie autonome KI-Agenten digitale Kundenreisen, Content-Management und Commerce verändern (inkl. Slides & Replay).",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://www.techdivision.com/digital-trends-2027"
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-27",
-      "date": "Mi, 27.01.2027 · 14:00–14:45 Uhr",
-      "title": "Neu in axesWord – barrierefreie PDF-Formulare direkt aus Word",
-      "provider": "axes4 (via A11y HUB)",
-      "topics": ["a11y"],
-      "topicLabel": "Barrierefreiheit (PDF/UA & WCAG)",
-      "desc": "Praxis-Session zur Erstellung normkonformer, barrierefreier PDF-Formulare.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZVjuhkWw8LjhGaDm7aRr40hIOR36GoeqkA-wHACZyBeqe8QZXWeJ901gSVX6zRx43lqj_aF8fIqfbarJUf97WhQ7c4zo6YDk9wdFsc_tKuahNQl49TMy0BGGtFTqTIy32q8nkeGxnUfQz-DSgIdvbxXgOv00qQoKAQQaLoinPXWJs8xCMFdRsoUfBlxjde8iN6C-zppkpV6SrlfhjLUP_Ym1N7nsYI5li"
-    },
-    {
-      "period": "live",
-      "isoDate": "2027-01-29",
-      "date": "Fr, 29.01.2027 · 15:00–16:30 Uhr MEZ (14:00 GMT)",
-      "title": "DaVinci Resolve for New Users (DaVinci Resolve Studio 21)",
-      "provider": "Blackmagic Design",
-      "topics": ["video"],
-      "topicLabel": "Videoproduktion & DaVinci Resolve",
-      "desc": "Englischsprachige Live-Einführung in Schnitt, Color Grading und Workflow in DaVinci Resolve Studio 21.",
-      "regRequired": true,
-      "regText": "Kostenlos · Zoom-Registrierung (nur live!)",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxNTL2kwYYaZydlt8mO6d0klwDgeYwB2VuvFa61aFM6QpnsRWkyRBNzezec8vZ2MxHP8EVsSMLJQ3F7tnj2Bs4Xf0x2M0FF_WHNg882B0F7V9M2lVYjtOcZXoguK8ed4O8nmRbVjkHot-2B-w1_8uu4kXElJBKGC483yBi"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Jederzeit",
-      "title": "DaVinci Resolve Trainingsvideos & Projektdateien",
-      "provider": "Blackmagic Design",
-      "topics": ["video"],
-      "topicLabel": "DaVinci Resolve & Videoschnitt",
-      "desc": "Offizielle Lernmodule zu Schnitt, Multicam, Color Grading, Fusion und Fairlight inkl. Übungsmaterial.",
-      "regRequired": false,
-      "regText": "Kostenlos · Ohne Anmeldung",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT2UbK20yd_4YHJAZWPVoS4JcnjU9h867KIT0-vsmTV_ovrnTxLQbfnadiGmJzPTl2AqIucQ6XkU9KUej023CNhxIVxdZEVw1zhuf-iEJbNo0IrKxYoqNkUsIqC5UauVLw4khx9UgblPSHKnemcntOj0sAyj3eQw=="
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Jederzeit",
-      "title": "Highlights der Adobe MAX 2026 & Adobe On-Demand-Webinare",
-      "provider": "Adobe",
-      "topics": ["video", "ki", "medien"],
-      "topicLabel": "Adobe Creative Cloud & KI",
-      "desc": "Keynotes, Sneaks und über 50 Sessions zu Design, Video, Creative Workflows und generativer KI.",
-      "regRequired": true,
-      "regText": "Kostenlos · Ggf. Adobe-Konto nötig",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3GCFNQq_CAK2b1HM5dSLyuQ9ZvfnCJgFzz0rSA0B4qGwop8li8G-taqZgnyZdUrk8sgYMgskdR7GpyHIxXuDilPVfn624f4VLa2-DDc0wJRRN3xI="
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Selbstlernkurs",
-      "title": "KI-Campus Kurse (u. a. Einführung in die KI, KI für Alle: Kompakt, KI-Kompetenzen für Lehrkräfte)",
-      "provider": "KI-Campus",
-      "topics": ["ki", "lernen"],
-      "topicLabel": "Künstliche Intelligenz & Bildung",
-      "desc": "Qualitätsgeprüfte Online-Kurse (3–10 Std.) mit Leistungsnachweis und praxisnahen Beispielen.",
-      "regRequired": true,
-      "regText": "Kostenlos · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcrDAnuKK80JmPpaFBAfGgBsWXfUJrldRrwvSOWRed1Yeb0QsYjhT-FERxaYNREHTIlB9uD4VthkFklN4twdQ_vZmWfP3m1cuSfEQY6-3LYF64jWjL-Rk0tF6P9qp2"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Selbstlernkurs",
-      "title": "openHPI Kurse & Adventskalender (u. a. Schmutzige Daten, CS Essentials)",
-      "provider": "openHPI (Hasso-Plattner-Institut)",
-      "topics": ["ki", "lernen"],
-      "topicLabel": "Daten, KI & Informatik",
-      "desc": "Selbstlernkurse im eigenen Tempo mit Zertifikat sowie Informatik-Aufgaben.",
-      "regRequired": true,
-      "regText": "Kostenlos · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdWw3DOqjt7Tj2Es-m_hGhmbG7SsX7hbythpgjQ-bKeZeshNlhLqjaGWLrzg6PD_zvB5lJ1Wzza7SnGlzG4OcRqYQTenx03dWw9E-pjoTAQSB_u_7QoDJueg=="
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Selbstlernkurs",
-      "title": "KI-Kompetenzen im Lernalltag & KI meets vhb",
-      "provider": "OPEN vhb",
-      "topics": ["ki", "lernen", "nocode"],
-      "topicLabel": "KI-Kompetenz & Automatisierung",
-      "desc": "Hochschulkurs zu Textarbeit, Visualisierung und Automatisierung wiederkehrender Aufgaben.",
-      "regRequired": true,
-      "regText": "Kostenlos · Einschreibung erforderlich",
-      "url": "https://open.vhb.org/kursliste"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · MOOCs",
-      "title": "KI-MOOCs (u. a. Generative KI: verstehen, gestalten, verantworten)",
-      "provider": "iMooX (TU Graz u. a.)",
-      "topics": ["ki", "lernen"],
-      "topicLabel": "Generative KI & Hochschule",
-      "desc": "Offene Universitätskurse auf Hochschulniveau mit interaktiven Einheiten und Teilnahmebestätigung.",
-      "regRequired": true,
-      "regText": "Kostenlos · Registrierung erforderlich",
-      "url": "https://imoox.at/mooc/"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Mediathek",
-      "title": "Haufe KI-Webinar-Archiv (KI-Agent B2B, Prompten mit System, KI in der Führung, AI Act)",
-      "provider": "Haufe Akademie",
-      "topics": ["ki", "fuehrung"],
-      "topicLabel": "KI-Agenten, Führung & Recht",
-      "desc": "Aufzeichnungen aktueller Fachwebinare inkl. des Webinars „KI in der Immobilienverwaltung“.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWnmJDi17lEM3d4FONSAyTLbBq5aIH34ZG_-l6d9pu5CpSbYfDkmrm7PpW_oGPny9Hcq567wzSUXAD3nUBzMdhYspgluV_orF3Fs2f6OMAcyIMTzQk3P36K1hIWGjF6SoRINBvNQ=="
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Ohne Hürde",
-      "title": "EULE Lernbereich, Dossier KI in der Lehre & Videoreihe „KI in 5 Minuten (KIBASE)“",
-      "provider": "DIE / wb-web",
-      "topics": ["lernen", "ki"],
-      "topicLabel": "Lern-Apps & Erwachsenenbildung",
-      "desc": "Barrierearme 9-teilige Videoreihe und Selbstlernpfade zum Lehren und Lernen mit digitalen Medien.",
-      "regRequired": false,
-      "regText": "Kostenlos · Ohne Anmeldung",
-      "url": "https://lernbereich.wb-web.de/#/lernen"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · MOOCs",
-      "title": "Lehren und Lernen mit digitalen Medien II & #MeKoMOOC20",
-      "provider": "iMooX",
-      "topics": ["lernen", "medien"],
-      "topicLabel": "Medienkompetenz & EdTech",
-      "desc": "Praxisnahe MOOCs zu digitalen Lerntools, Medienproduktion und Didaktik.",
-      "regRequired": true,
-      "regText": "Kostenlos · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkPWa2Urlnu_owqg-VC-ALI9Fi4QbLZMPFxlzKwYHCfW0xAfC0BV6ObQ97qJ5bNgf0cnVU8WoJf36uZ4hMvD6AP_qnT1HlhJhOR86PR5eRNdaWvQFtAhJUKGi8wfNGPQ=="
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Selbstlernkurse",
-      "title": "Social Media Leitfaden & Einführung in die Mediendidaktik",
-      "provider": "OPEN vhb",
-      "topics": ["medien", "lernen"],
-      "topicLabel": "Medien & Mediendidaktik",
-      "desc": "Sicheres Agieren in sozialen Netzwerken und Konzeption digitaler Lernangebote.",
-      "regRequired": true,
-      "regText": "Kostenlos · Einschreibung erforderlich",
-      "url": "https://open.vhb.org/kursliste"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Materialien & Podcast",
-      "title": "Lerneinheiten zu KI-Agenten (KIMADU) & Podcast „Bildung auf die Ohren“",
-      "provider": "Deutscher Bildungsserver",
-      "topics": ["lernen", "ki"],
-      "topicLabel": "KI-Agenten & Bildungsmedien",
-      "desc": "Kuratierte OER-Sammlungen, Themendossiers und Audio-Beiträge zu KI im Bildungsbereich.",
-      "regRequired": false,
-      "regText": "Kostenlos · Ohne Anmeldung",
-      "url": "https://www.bildungsserver.de"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · 8 Module (ca. 16 Std.)",
-      "title": "Gemeinsam digital: Digitale Barrierefreiheit für eine inklusive Zukunft",
-      "provider": "OPEN vhb",
-      "topics": ["a11y", "ki"],
-      "topicLabel": "Barrierefreiheit (BFSG & UDL)",
-      "desc": "Umfassender Kurs zu BFSG, Universal Design for Learning und KI-gestützter Zugänglichkeit.",
-      "regRequired": true,
-      "regText": "Kostenlos · Einschreibung erforderlich",
-      "url": "https://open.vhb.org/blocks/occoursemetaselect/detailpage.php?id=453"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · 6 Lektionen",
-      "title": "Digital Accessibility (EU-Rechtsrahmen, barrierefreies Publizieren & Web-Tests)",
-      "provider": "iMooX",
-      "topics": ["a11y"],
-      "topicLabel": "Digitale Barrierefreiheit",
-      "desc": "14 kompakte Lernvideos zur praktischen Umsetzung und Prüfung barrierefreier Dokumente und Websites.",
-      "regRequired": true,
-      "regText": "Kostenlos · Einschreibung erforderlich",
-      "url": "https://imoox.at/course/diba"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Kurzvideos",
-      "title": "Videoreihe „15 Minuten kompakt“ / BFSG-Webinare & DACH-Event-Archiv",
-      "provider": "Bundesfachstelle Barrierefreiheit & A11y HUB",
-      "topics": ["a11y"],
-      "topicLabel": "BFSG & WCAG-Praxis",
-      "desc": "Kompakte Anleitungen zu Alternativtexten, Kontrasten, Vergrößerung und barrierefreien Dokumenten.",
-      "regRequired": false,
-      "regText": "Kostenlos · Ohne Anmeldung",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcRJHKFw1JpTmJ2vJW4XamTq4zkY7exq0FkQHLsxndsTF6c8WGnoZXod06FOCWZSfSlXM5ZHOLgKGzzExlRDtXRIp4QzDcF6ICsIWisgAl5xiBYESgqzHYdP0RS08lCMBSxQFuexr9qrtXiNI-SdHwCx4qni8sScwMQK2PH0Yj40x_rGyARHrVNAihthfynZJhcbJ-RrOG4NDNRHu2sgysBhT2NkDMJAR6jiM8lWYHGU81ZuK1j8MT-8kqJuIvigjXFRc="
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Dossier & Praxis",
-      "title": "Dossier Barrierefreiheit & „Keine Barrieren im Netz“",
-      "provider": "DIE / wb-web",
-      "topics": ["a11y", "lernen"],
-      "topicLabel": "Barrierefreies E-Learning",
-      "desc": "Leitfäden und Multimedia-Checklisten für barrierefreie Lerninhalte.",
-      "regRequired": false,
-      "regText": "Kostenlos · Ohne Anmeldung",
-      "url": "https://lernbereich.wb-web.de/#/lernen"
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Mediathek",
-      "title": "OMT Webinar-Mediathek (Mit AI für AI, SEO/GEO & Agentic Commerce, KI trifft Funnel)",
+      "period": "next",
+      "isoDate": "2027-01-28",
+      "date": "Do, 28.01.2027 · 15:00–16:00 Uhr",
+      "title": "SISTRIX SEO Talk (Runde 21)",
       "provider": "OMT",
-      "topics": ["ki", "medien"],
-      "topicLabel": "Content, KI & Marketing",
-      "desc": "Großes Archiv mit Praxis-Aufzeichnungen inkl. Social Listening mit KI & Copilot.",
+      "topics": [
+        "ki",
+        "medien"
+      ],
+      "topicLabel": "KI, SEO & Medien",
+      "desc": "Live-Webinar mit Mario Jung, Vanessa Wurster, Julia Weißbach und Sebastian zu aktuellen Suchmaschinen- und Content-Entwicklungen.",
       "regRequired": true,
       "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://www.omt.de/social-media-webinare/"
+      "url": "https://www.omt.de/webinare/"
     },
     {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Aufzeichnung",
-      "title": "Führen im KI-Zeitalter (Jens Glende)",
-      "provider": "Manager Institut",
-      "topics": ["fuehrung", "ki"],
-      "topicLabel": "Teamführung & KI",
-      "desc": "Wie Führungskräfte Teams sicher durch KI-gestützte Arbeitsprozesse begleiten.",
-      "regRequired": true,
-      "regText": "Kostenlos · Anmeldung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENSTmYIULNHgSidglQgjDcKwLXPgV-92TQvGT9C5rxdVp_SKjo2-vvrduM24LU6PuJoN74INEmXsXy355stTTq7oubaoK986BlnD_x4TjhZDMmwePvtbXL9SIb6ALqJVWR1w7mpZEafgCF4PZascM_L_vvugfKfyNJFF6dE_WhM-Z0P4ngPg=="
-    },
-    {
-      "period": "ondemand",
-      "isoDate": null,
-      "date": "On-Demand · Laufend",
-      "title": "KommunalAkademie digital – Selbstlernkurse & Mediathek",
+      "period": "next",
+      "isoDate": "2027-01-26",
+      "date": "Di, 26.01.2027 · 11:00–12:00 Uhr",
+      "title": "Künstliche Intelligenz in der politischen Kommunikation",
       "provider": "Friedrich-Ebert-Stiftung",
-      "topics": ["medien", "fuehrung"],
-      "topicLabel": "Kommunikation & Engagement",
-      "desc": "Digitale Selbstlernangebote und Medienformate für ehrenamtliche und kommunikative Praxis.",
+      "topics": [
+        "ki",
+        "fuehrung"
+      ],
+      "topicLabel": "KI & Kommunikation",
+      "desc": "Online-Veranstaltung dazu, wie KI politische Kommunikation, Debatten, Analysen und Kampagnen verändert.",
       "regRequired": true,
-      "regText": "Kostenlos · Registrierung erforderlich",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa_V82IbIw1i5PRbQw0NOsoufnUh_Ae4AKXIoRwTnt-gFyipBafCEjkiEM0Mz0FFh9-msPR_Ft30-_zBam4OeB_7bKlUqBxYY7oli4aoNojjQWs4SbVdwgGebkMKPLQyg="
+      "regText": "Kostenlos · Anmeldung erforderlich",
+      "url": "https://www.fes.de/veranstaltungen/veranstaltungsdetail/292355"
+    },
+    {
+      "period": "next",
+      "isoDate": "2027-01-29",
+      "date": "Fr, 29.01.2027 · 15:00–16:30 Uhr",
+      "title": "DaVinci Resolve for New Users (Online Seminar)",
+      "provider": "Blackmagic Design",
+      "topics": [
+        "video",
+        "davinci"
+      ],
+      "topicLabel": "Video & DaVinci Resolve",
+      "desc": "Kostenloses 90-Minuten-Seminar (14:00 GMT) zum Einstieg in Schnitt, Color, Fusion und Fairlight in DaVinci Resolve Studio 21.",
+      "regRequired": true,
+      "regText": "Kostenlos · Anmeldung erforderlich",
+      "url": "https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars"
+    },
+    {
+      "period": "next",
+      "isoDate": "2027-02-19",
+      "date": "Fr, 19.02.2027 · 15:00–16:30 Uhr",
+      "title": "Creative Looks with AI Tools (DaVinci Resolve Online Seminar)",
+      "provider": "Blackmagic Design",
+      "topics": [
+        "video",
+        "davinci",
+        "ki"
+      ],
+      "topicLabel": "Video, KI & DaVinci Resolve",
+      "desc": "Ausblick auf das 90-Minuten-Seminar (14:00 GMT) zu DaVinci AI Neural Engine, Magic Mask, Object Removal und Relight.",
+      "regRequired": true,
+      "regText": "Kostenlos · Anmeldung erforderlich",
+      "url": "https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars"
+    },
+    {
+      "period": "next",
+      "isoDate": "2027-02-26",
+      "date": "Fr, 26.02.2027 · 15:00–16:30 Uhr",
+      "title": "Fairlight Fundamentals for Video Editors (DaVinci Resolve)",
+      "provider": "Blackmagic Design",
+      "topics": [
+        "video",
+        "davinci"
+      ],
+      "topicLabel": "Video & DaVinci Resolve",
+      "desc": "Ausblick auf den Audio-Workshop (14:00 GMT) mit Audio-Klassifikation, Voice Isolation, Ducker und Dolby-Atmos-Export.",
+      "regRequired": true,
+      "regText": "Kostenlos · Anmeldung erforderlich",
+      "url": "https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars"
+    },
+    {
+      "period": "ondemand",
+      "isoDate": null,
+      "date": "On-Demand · Flexibel",
+      "title": "Digitale Barrierefreiheit (MOOC)",
+      "provider": "iMooX",
+      "topics": [
+        "a11y",
+        "lernen"
+      ],
+      "topicLabel": "Barrierefreiheit (WCAG/BFSG)",
+      "desc": "6 Lektionen (14 Videos, CC BY-SA 4.0) zu Grundlagen, rechtlichem Rahmen, Prüfung von Websites und barrierefreier Gestaltung.",
+      "regRequired": true,
+      "regText": "Kostenlos · Anmeldung erforderlich",
+      "url": "https://imoox.at/course/diba?lang=de"
+    },
+    {
+      "period": "ondemand",
+      "isoDate": null,
+      "date": "On-Demand · Flexibel",
+      "title": "KommunalAkademie digital: Öffentlichkeitsarbeit",
+      "provider": "Friedrich-Ebert-Stiftung",
+      "topics": [
+        "fuehrung",
+        "medien",
+        "lernen"
+      ],
+      "topicLabel": "Teamführung & Medien",
+      "desc": "Selbstlernkurs mit über 20 Lernvideos und Quizfragen zu Öffentlichkeitsarbeit, Gremienarbeit und digitaler Verwaltung.",
+      "regRequired": true,
+      "regText": "Kostenlos · Anmeldung erforderlich",
+      "url": "https://www.fes.de/veranstaltungen"
     }
   ]
 }
+webinar-radar-angebote.json
+webinar-radar-angebote.json wird angezeigt.
